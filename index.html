@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tinkerbrook Handyman demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo">Demo website. The business name, photos and contact details are made up.</div>
+<header><div class="wrap">
+<a class="logo" href="#top">Tinkerbrook Handyman Co.</a>
+<nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Small jobs.<br>Done right.</h1>
+<p>Home repairs, painting and odd jobs for Maple Hollow and nearby towns. Send us your to-do list and we'll work through it.</p>
+<div class="actions"><a class="btn" href="#contact">Request a free estimate</a><a class="btn ghost" href="#work">See our work</a></div>
+</div>
+<img src="assets/hero.svg" alt="Sample illustration of a house" width="900" height="700">
+</div></div>
+<div class="tape" aria-hidden="true"></div>
+<section id="services"><div class="wrap">
+<h2>What we do</h2><p class="lead">One visit can cover several small jobs.</p>
+<ul class="services"><li><h3>Repairs around the house</h3><p>Sticking doors, loose railings, holes in drywall and other fixes on your list.</p></li><li><h3>Painting</h3><p>Rooms, trim, doors and touch-ups, with furniture covered and cleanup included.</p></li><li><h3>Decks and fences</h3><p>Replacing boards and pickets, tightening posts, sanding and staining.</p></li><li><h3>Kitchen and bath</h3><p>Faucet swaps, caulking, cabinet hardware and tile patching.</p></li><li><h3>Assembly and mounting</h3><p>Furniture, shelves, curtain rods, mirrors and TV brackets.</p></li><li><h3>Seasonal upkeep</h3><p>Gutter cleaning, weatherstripping and storm door adjustments.</p></li></ul>
+</div></section>
+<section id="work" class="alt"><div class="wrap">
+<h2>Recent work</h2><p class="lead">Sample pictures, ready to be replaced with real job photos.</p>
+<div class="gallery"><figure><img src="assets/deck.svg" alt="Sample illustration: back deck refresh" width="800" height="600"><figcaption>Back deck refresh</figcaption></figure><figure><img src="assets/faucet.svg" alt="Sample illustration: kitchen faucet swap" width="800" height="600"><figcaption>Kitchen faucet swap</figcaption></figure><figure><img src="assets/painting.svg" alt="Sample illustration: living room repaint" width="800" height="600"><figcaption>Living room repaint</figcaption></figure><figure><img src="assets/fence.svg" alt="Sample illustration: cedar fence repair" width="800" height="600"><figcaption>Cedar fence repair</figcaption></figure><figure><img src="assets/shelves.svg" alt="Sample illustration: wall shelving" width="800" height="600"><figcaption>Wall shelving</figcaption></figure><figure><img src="assets/door.svg" alt="Sample illustration: front door rehang" width="800" height="600"><figcaption>Front door rehang</figcaption></figure></div>
+</div></section>
+<section id="about"><div class="wrap about">
+<img src="assets/owner.svg" alt="Sample illustration of the owner" width="700" height="800">
+<div>
+<h2>Meet Sam</h2>
+<p>Sam Porter started Tinkerbrook to help neighbors with the jobs that are too small for a contractor and too fiddly for a free Saturday.</p>
+<ul class="facts"><li>Written estimate before work starts</li><li>Arrival window confirmed the day before</li><li>Work area cleaned up before we leave</li></ul>
+</div>
+</div></section>
+<section class="alt"><div class="wrap">
+<h2>What customers say</h2><p class="lead">Real reviews will go here.</p>
+<div class="reviews"><div class="review">Space for a real customer review. Add it once a customer has given permission.<strong>Customer name, town</strong></div><div class="review">Space for a real customer review. Add it once a customer has given permission.<strong>Customer name, town</strong></div><div class="review">Space for a real customer review. Add it once a customer has given permission.<strong>Customer name, town</strong></div></div>
+</div></section>
+<section id="contact"><div class="wrap contact">
+<div>
+<h2>Tell us what needs fixing</h2>
+<p>Call <strong>(555) 010-0142</strong><br>Email <strong>hello@example.com</strong></p>
+<p>Monday to Friday, 8 am to 5 pm<br>Serving Maple Hollow and nearby towns</p>
+</div>
+<form id="estimate">
+<label for="name">Your name<input id="name" required autocomplete="name"></label>
+<label for="phone">Phone or email<input id="phone" required></label>
+<label for="job">Type of job<select id="job"><option>Repairs around the house</option><option>Painting</option><option>Decks and fences</option><option>Kitchen and bath</option><option>Assembly and mounting</option><option>Seasonal upkeep</option><option>Something else</option></select></label>
+<label for="details">Details<textarea id="details" rows="4"></textarea></label>
+<div><button class="btn" type="submit">Request estimate</button></div>
+<p id="status" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">Tinkerbrook Handyman Co. is a fictional business used for this demo.</div></footer>
+<script>
+document.getElementById('estimate').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('status').textContent = 'This is a demo, so nothing was sent. The live site will deliver requests to the business.';
+});
+</script>
+</body>
+</html>
